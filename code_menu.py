@@ -44,14 +44,14 @@ def variable_examples():
             print ("Name:", name)
         elif choice == "2":
             age = "18"
-             print ("Age:", age)
+            print ("Age:", age)
         elif choice == "3":
             name = "jhon"
             age = "18"
             course = "BSIT"
-             print ("Name:", name)
-             print ("Age:", age)
-             print ("Course:", course)
+            print ("Name:", name)
+            print ("Age:", age)
+            print ("Course:", course)
         elif choice == "0":
             break
         else:
@@ -91,8 +91,8 @@ def operator_examples():
                         print("sorry it connot devided by zero")
                 elif choice == "5":  
                     print("to compare two numbers, we need to check their relationship")       
-                    print("first number is greater:," num1 > num2)  
-                    print("numbers are equal:," num1 == num2) 
+                    print("first number is greater:", num1 > num2)  
+                    print("numbers are equal:", num1 == num2) 
             except ValueError:
                 print("enter a valid numbers choose 1-5 or 0")
         else:
@@ -124,7 +124,7 @@ def conditional_examples():
             try:
                 number = float(input("enter integer: "))
                 
-                if number % 2 = 0:
+                if number % 2 == 0:
                     print("the number is even")
                 else:
                     print("the number is odd")
@@ -209,7 +209,7 @@ def list_examples():
             item = input("enter a fruit to remove: ")
             if item in fruits:
                 fruits.remove(item)
-                print("updated list:" fruits)
+                print("updated list:", fruits)
             else:
                 print("item not found")
 
