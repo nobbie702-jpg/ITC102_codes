@@ -1,12 +1,4 @@
-print ("welcome to the Fundamentals of programming Menu")
-Name = input("What is your name?  ")
-print ("hi, {Name} ! let's start shall we?")
-continue_program = input ("let's start shall we? (True/False): ")
-True == "true" 
-if continue_program == "false or continue_program == False":
-    print ("thank for using this menu!!")
-    print ("buh bye!!")
-    exit()
+
 
 #1st
 def print_examples():
@@ -20,10 +12,10 @@ def print_examples():
         if choice == "1":
             print("\"helo world\" this is the first program in python." )
         elif choice == "2":
-            print("Welome to python it time to learn the basics.")
+            print("Welome to python its time to learn the basics.")
             print("Learning python is fun") 
         elif choice == "3":
-            name = "student"
+            name = "eldon"
             print ("hi! welcome to programming, what is your name?", name)
         elif choice == "0":
             break
@@ -172,12 +164,12 @@ def loop_examples():
             number = 1
             while number <= 5:
                 print(number)
-                number = 1
+                number += 1
         elif choice == "3":
             try:
                 number = int(input("enter a number: "))
                 for x in range(1, 11):
-                    print(number, "x", x, "x", number * x)
+                    print(number, "x", x, "=", number * x)
             except ValueError:
                 print("enter a whole number")
         
@@ -188,7 +180,7 @@ def loop_examples():
 
 #6
 def list_examples():
-    fruits = ("apple", "banana", "mango", "grapes", "melon", "watermelon", "applemango", "blueberry", "strawberry", "pineapple")
+    fruits = ["apple", "banana", "mango", "grapes", "melon", "watermelon"]
     while True:
         print("\n*** List ***")
         print("1. display list")
@@ -216,7 +208,7 @@ def list_examples():
         elif choice == "4":
             print("currnet list:", fruits)
             try:
-                index = int(input("enter index (0-9): "))
+                index = int(input("enter index (0-5): "))
                 print ("selected item:", fruits[index])
             except (ValueError, IndexError):
                 print("invalid index")
@@ -276,7 +268,7 @@ def user_program():
     try:
         exec(code)
         print("program executed successfully")
-    except exception as error:
+    except Exception as error:
         print("Error:", error)   
 
 #main menu
